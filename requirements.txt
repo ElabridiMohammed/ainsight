@@ -1,0 +1,27 @@
+# SAQIA.AI Backend — Dependencies
+# =================================
+
+# Core
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.8
+
+# Krigeage
+pykrige>=1.7
+
+# Explainability
+shap>=0.50
+
+# API
+flask>=3.0
+flask-cors>=4.0
+
+# Serialization
+joblib>=1.3
+
+# OpenAI
+openai>=1.0
+
+# Production server
+gunicorn>=21.0

@@ -1,0 +1,301 @@
+id,latitude,longitude,source,nappe,altitude_m,pluvio_mm_an,temp_moy_C,etp_mm_an,dist_sebkha_km,dist_cote_km,dist_marrakech_km,profondeur_m,lithologie,lithologie_nom,ndvi,grace_cm,CE_dSm,CE_uScm,classe_fao
+PT_001,31.5433,-9.6892,ABHT_2021,ABHT_reel,108.0,174.1,19.2,1725.8,37.41,8.51,162.18,5.9,0,Alluvions quaternaires,0.108,-6.7,2.286,2286,modéré
+PT_002,31.6323,-9.2234,ABHT_2021,ABHT_reel,433.0,219.1,19.6,1622.2,8.09,33.56,117.72,26.0,1,Calcaires crétacés,0.182,-3.2,1.996,1996,modéré
+PT_003,31.6419,-9.6421,ABHT_2021,ABHT_reel,76.0,172.7,19.2,1739.9,32.73,14.85,157.36,21.4,1,Calcaires crétacés,0.172,-1.62,2.209,2209,modéré
+PT_004,31.7236,-8.6495,ABHT_2021,ABHT_reel,245.0,255.2,20.0,1769.9,18.87,77.1,64.2,20.9,2,Argiles rouges pliocènes,0.227,-3.08,1.873,1873,modéré
+PT_005,31.6495,-8.5061,ABHT_2021,ABHT_reel,330.0,255.2,19.9,1617.2,9.47,92.96,49.85,23.1,1,Calcaires crétacés,0.245,-0.92,1.928,1928,modéré
+PT_006,31.6777,-8.0333,ABHT_2021,ABHT_reel,406.0,265.7,19.9,1733.8,25.37,132.38,7.32,22.2,0,Alluvions quaternaires,0.423,-8.0,1.757,1757,modéré
+PT_007,31.6572,-8.0179,ABHT_2021,ABHT_reel,434.0,284.2,19.5,1632.3,23.24,134.83,4.69,44.8,2,Argiles rouges pliocènes,0.391,-4.61,1.799,1799,modéré
+PT_008,31.9793,-7.9605,ABHT_2021,ABHT_reel,452.0,262.9,20.0,1630.6,54.49,124.73,38.88,27.2,2,Argiles rouges pliocènes,0.224,-2.53,1.681,1681,modéré
+PT_009,32.0915,-7.9563,ABHT_2021,ABHT_reel,425.0,255.0,20.2,1724.2,62.28,122.07,51.37,38.6,4,Schistes paléozoïques,0.222,-7.57,1.8,1800,modéré
+PT_010,31.524,-9.4184,ABHT_2021,ABHT_reel,299.0,206.1,19.3,1673.7,14.04,28.05,136.77,26.4,5,Basaltes éocènes,0.226,-1.65,0.551,551,sûr
+PT_011,31.3863,-8.7848,ABHT_2021,ABHT_reel,520.0,231.8,21.2,1731.7,46.2,83.01,80.96,54.0,5,Basaltes éocènes,0.199,-4.83,0.503,503,sûr
+PT_012,31.5451,-8.765,ABHT_2021,ABHT_reel,357.0,252.4,20.0,1756.8,35.6,77.72,74.95,20.0,3,Conglomérats,0.211,-5.8,0.645,645,sûr
+PT_013,31.4112,-8.4425,ABHT_2021,ABHT_reel,549.0,257.5,20.0,1555.8,15.14,111.47,50.14,31.4,0,Alluvions quaternaires,0.167,-5.22,0.491,491,sûr
+PT_014,31.509,-8.1909,ABHT_2021,ABHT_reel,481.0,259.2,20.4,1621.6,14.89,126.65,24.09,29.5,0,Alluvions quaternaires,0.321,-4.36,0.58,580,sûr
+PT_015,31.2478,-7.9802,ABHT_2021,ABHT_reel,1172.0,267.0,19.5,1353.7,19.21,158.94,42.5,116.2,3,Conglomérats,0.253,-3.92,0.497,497,sûr
+PT_016,31.4114,-7.5384,ABHT_2021,ABHT_reel,1115.0,255.1,20.1,1508.7,13.7,187.21,48.4,63.1,3,Conglomérats,0.316,-2.89,0.586,586,sûr
+PT_017,31.5823,-7.7125,ABHT_2021,ABHT_reel,603.0,281.4,20.6,1646.0,26.0,163.92,25.88,48.3,4,Schistes paléozoïques,0.324,-8.19,0.635,635,sûr
+PT_018,31.7322,-7.472,ABHT_2021,ABHT_reel,624.0,294.0,21.4,1722.1,49.57,177.36,49.39,52.7,0,Alluvions quaternaires,0.334,-8.13,0.788,788,modéré
+PT_019,31.9917,-7.8197,ABHT_2021,ABHT_reel,438.0,263.2,20.3,1687.3,64.05,137.13,42.98,63.8,2,Argiles rouges pliocènes,0.203,-3.23,0.975,975,modéré
+PT_020,32.0893,-8.4137,ABHT_2021,ABHT_reel,458.0,256.1,20.6,1752.9,41.21,80.31,65.47,43.3,0,Alluvions quaternaires,0.208,-3.01,0.898,898,modéré
+PT_021,32.114,-8.567,ABHT_2021,ABHT_reel,432.0,251.9,19.9,1683.9,45.18,65.72,77.26,28.4,2,Argiles rouges pliocènes,0.189,-3.94,1.04,1040,modéré
+PT_022,31.6479,-7.9177,ABHT_2021,ABHT_reel,463.0,276.4,19.9,1594.2,25.33,143.46,6.22,24.1,1,Calcaires crétacés,0.424,-9.47,0.748,748,modéré
+PT_023,31.5628,-7.8968,ABHT_2021,ABHT_reel,530.0,270.6,20.1,1580.0,19.19,149.38,10.86,47.6,1,Calcaires crétacés,0.358,-3.42,0.639,639,sûr
+PT_024,31.35967,-8.14569,synthetic_augmented,Haouz_Mejjate,666.0,265.5,20.0,1653.5,13.54,138.95,33.92,41.5,0,Alluvions quaternaires,0.26,-6.35,3.781,3781,sévère
+PT_025,31.73832,-8.50221,synthetic_augmented,Haouz_Mejjate,273.0,267.2,20.0,1685.1,5.34,88.95,50.86,29.9,3,Conglomérats,0.23,-7.03,5.943,5943,sévère
+PT_026,31.48964,-7.51369,synthetic_augmented,Haouz_Mejjate,1016.0,272.7,20.2,1540.4,22.62,185.4,46.86,57.3,2,Argiles rouges pliocènes,0.288,-4.19,3.597,3597,sévère
+PT_027,31.34907,-7.59711,synthetic_augmented,Haouz_Mejjate,2334.0,274.6,20.6,1113.6,5.46,184.95,47.89,137.9,3,Conglomérats,0.205,-4.55,3.454,3454,sévère
+PT_028,31.52913,-7.73845,synthetic_augmented,Haouz_Mejjate,590.0,267.6,20.2,1597.5,19.67,164.72,25.48,32.0,0,Alluvions quaternaires,0.235,-10.98,3.627,3627,sévère
+PT_029,31.40124,-8.16297,synthetic_augmented,Haouz_Mejjate,656.0,271.4,20.6,1655.6,12.01,135.04,30.79,34.2,3,Conglomérats,0.244,-4.37,3.839,3839,sévère
+PT_030,31.39798,-7.6165,synthetic_augmented,Haouz_Mejjate,1897.0,259.1,20.0,1267.1,11.01,181.0,43.05,118.1,2,Argiles rouges pliocènes,0.206,-6.19,3.687,3687,sévère
+PT_031,31.27409,-8.11043,synthetic_augmented,Haouz_Mejjate,811.0,270.2,19.7,1565.2,19.89,146.37,41.46,49.4,3,Conglomérats,0.247,-3.66,2.932,2932,modéré
+PT_032,31.59725,-7.5843,synthetic_augmented,Haouz_Mejjate,667.0,280.4,20.3,1626.8,33.09,173.83,37.65,40.6,2,Argiles rouges pliocènes,0.199,-3.55,4.023,4023,sévère
+PT_033,31.2653,-8.46645,synthetic_augmented,Haouz_Mejjate,791.0,242.4,20.2,1613.9,18.41,116.0,61.43,46.2,3,Conglomérats,0.187,-4.17,3.234,3234,sévère
+PT_034,31.36595,-7.89281,synthetic_augmented,Haouz_Mejjate,892.0,258.2,20.1,1543.1,4.35,159.1,30.5,56.6,1,Calcaires crétacés,0.305,-3.82,4.485,4485,sévère
+PT_035,31.36797,-7.53645,synthetic_augmented,Haouz_Mejjate,2067.0,259.1,21.0,1280.5,9.67,189.3,51.16,116.9,0,Alluvions quaternaires,0.318,-2.87,2.791,2791,modéré
+PT_036,31.32458,-8.54841,synthetic_augmented,Haouz_Mejjate,626.0,242.9,20.1,1632.0,23.76,106.06,63.71,47.2,3,Conglomérats,0.16,-5.66,3.266,3266,sévère
+PT_037,31.48523,-7.84916,synthetic_augmented,Haouz_Mejjate,630.0,275.6,20.0,1627.8,11.7,156.89,20.32,52.4,2,Argiles rouges pliocènes,0.326,-5.88,4.74,4740,sévère
+PT_038,31.68969,-7.84879,synthetic_augmented,Haouz_Mejjate,445.0,273.2,19.8,1723.2,32.77,146.87,14.08,28.9,3,Conglomérats,0.349,-8.53,3.195,3195,sévère
+PT_039,31.51014,-8.08629,synthetic_augmented,Haouz_Mejjate,549.0,280.5,20.1,1637.5,7.52,135.38,16.7,28.8,2,Argiles rouges pliocènes,0.28,-7.16,6.438,6438,sévère
+PT_040,31.3787,-8.04117,synthetic_augmented,Haouz_Mejjate,803.0,276.9,20.3,1530.7,7.97,146.19,28.54,46.5,0,Alluvions quaternaires,0.273,-7.13,4.242,4242,sévère
+PT_041,31.53723,-8.06084,synthetic_augmented,Haouz_Mejjate,530.0,271.2,20.3,1662.2,9.75,136.23,12.85,39.6,0,Alluvions quaternaires,0.347,-7.87,4.262,4262,sévère
+PT_042,31.35359,-8.10403,synthetic_augmented,Haouz_Mejjate,715.0,281.9,19.2,1442.2,11.88,142.62,32.91,50.1,3,Conglomérats,0.259,-3.66,3.397,3397,sévère
+PT_043,31.71996,-8.25707,synthetic_augmented,Haouz_Mejjate,353.0,276.4,19.9,1771.8,18.25,111.3,28.06,48.8,0,Alluvions quaternaires,0.274,-2.44,3.489,3489,sévère
+PT_044,31.2615,-8.32599,synthetic_augmented,Haouz_Mejjate,867.0,256.9,20.3,1594.2,10.15,128.12,52.5,71.6,3,Conglomérats,0.258,-7.03,3.633,3633,sévère
+PT_045,31.35549,-8.37711,synthetic_augmented,Haouz_Mejjate,723.0,235.2,20.4,1578.1,7.35,119.48,48.47,46.5,2,Argiles rouges pliocènes,0.161,-5.13,6.38,6380,sévère
+PT_046,31.5855,-7.78353,synthetic_augmented,Haouz_Mejjate,531.0,276.2,20.0,1710.8,23.7,157.92,19.25,27.3,0,Alluvions quaternaires,0.319,-6.62,3.452,3452,sévère
+PT_047,31.67728,-8.50722,synthetic_augmented,Haouz_Mejjate,314.0,266.0,19.9,1846.0,7.2,91.41,50.18,27.0,1,Calcaires crétacés,0.2,-6.26,4.998,4998,sévère
+PT_048,31.33498,-7.5265,synthetic_augmented,Haouz_Mejjate,1970.0,282.2,19.7,1157.5,7.99,191.68,54.09,129.8,4,Schistes paléozoïques,0.306,-6.56,3.266,3266,sévère
+PT_049,31.27521,-7.883,synthetic_augmented,Haouz_Mejjate,1755.0,281.5,19.6,1223.6,12.07,165.01,40.51,89.6,5,Basaltes éocènes,0.292,-4.05,2.402,2402,modéré
+PT_050,31.74815,-8.0905,synthetic_augmented,Haouz_Mejjate,391.0,269.0,20.2,1729.1,33.37,123.71,16.79,29.3,0,Alluvions quaternaires,0.345,-4.81,3.329,3329,sévère
+PT_051,31.43607,-7.87194,synthetic_augmented,Haouz_Mejjate,695.0,263.6,19.8,1483.7,6.57,157.25,23.87,58.1,0,Alluvions quaternaires,0.256,-7.87,4.727,4727,sévère
+PT_052,31.58681,-7.94267,synthetic_augmented,Haouz_Mejjate,503.0,288.8,19.8,1733.0,18.3,144.36,5.96,35.8,5,Basaltes éocènes,0.403,-11.94,3.156,3156,sévère
+PT_053,31.54375,-8.49349,synthetic_augmented,Haouz_Mejjate,425.0,255.5,19.7,1631.7,20.03,100.15,49.57,63.6,2,Argiles rouges pliocènes,0.175,-6.17,4.609,4609,sévère
+PT_054,31.7487,-7.89905,synthetic_augmented,Haouz_Mejjate,464.0,288.9,20.1,1657.4,36.16,139.65,15.26,58.8,2,Argiles rouges pliocènes,0.302,-9.81,3.852,3852,sévère
+PT_055,31.3341,-8.2246,synthetic_augmented,Haouz_Mejjate,788.0,263.0,20.0,1572.1,7.38,133.85,40.26,90.8,0,Alluvions quaternaires,0.229,-4.02,4.25,4250,sévère
+PT_056,31.38373,-7.82344,synthetic_augmented,Haouz_Mejjate,825.0,262.1,19.9,1531.4,2.56,163.97,31.15,58.2,3,Conglomérats,0.268,-3.74,5.864,5864,sévère
+PT_057,31.30355,-8.41714,synthetic_augmented,Haouz_Mejjate,791.0,263.3,20.3,1539.1,12.27,118.29,55.1,42.4,5,Basaltes éocènes,0.21,-8.06,3.502,3502,sévère
+PT_058,31.65971,-7.77344,synthetic_augmented,Haouz_Mejjate,496.0,271.0,20.3,1667.2,31.94,154.73,19.83,25.8,0,Alluvions quaternaires,0.272,-4.93,3.424,3424,sévère
+PT_059,31.38962,-7.65875,synthetic_augmented,Haouz_Mejjate,1410.0,268.1,20.2,1430.1,11.42,177.73,40.52,70.5,3,Conglomérats,0.311,-3.73,2.913,2913,modéré
+PT_060,31.39177,-8.41519,synthetic_augmented,Haouz_Mejjate,594.0,265.2,19.6,1566.7,11.88,114.65,49.03,41.9,2,Argiles rouges pliocènes,0.274,-3.92,4.987,4987,sévère
+PT_061,31.36622,-7.69627,synthetic_augmented,Haouz_Mejjate,1675.0,267.8,20.1,1304.5,11.74,175.64,39.8,115.3,0,Alluvions quaternaires,0.304,-8.02,2.845,2845,modéré
+PT_062,31.54877,-7.53955,synthetic_augmented,Haouz_Mejjate,1018.0,268.3,20.3,1465.1,28.25,180.08,42.69,84.7,4,Schistes paléozoïques,0.329,-6.73,2.886,2886,modéré
+PT_063,31.60801,-8.53572,synthetic_augmented,Haouz_Mejjate,345.0,262.5,20.1,1699.8,14.86,92.88,52.68,27.0,5,Basaltes éocènes,0.147,-3.92,3.916,3916,sévère
+PT_064,31.7126,-7.92618,synthetic_augmented,Haouz_Mejjate,433.0,269.2,19.9,1655.6,31.47,139.21,10.5,93.7,0,Alluvions quaternaires,0.323,-6.81,2.956,2956,modéré
+PT_065,31.6953,-8.37714,synthetic_augmented,Haouz_Mejjate,324.0,276.4,19.9,1692.2,7.42,101.71,38.28,32.5,2,Argiles rouges pliocènes,0.331,-9.5,6.649,6649,sévère
+PT_066,31.71614,-8.12355,synthetic_augmented,Haouz_Mejjate,360.0,266.5,20.1,1693.2,30.4,122.88,16.62,49.4,2,Argiles rouges pliocènes,0.362,-5.82,4.063,4063,sévère
+PT_067,31.41191,-7.89376,synthetic_augmented,Haouz_Mejjate,753.0,270.0,20.3,1585.5,5.46,156.61,25.59,42.1,5,Basaltes éocènes,0.316,-4.16,4.563,4563,sévère
+PT_068,31.46265,-7.82418,synthetic_augmented,Haouz_Mejjate,676.0,271.2,19.9,1551.1,9.51,160.08,23.76,43.2,0,Alluvions quaternaires,0.247,-5.24,4.155,4155,sévère
+PT_069,31.72341,-8.53832,synthetic_augmented,Haouz_Mejjate,277.0,262.7,20.2,1643.4,8.36,86.51,53.84,23.0,1,Calcaires crétacés,0.215,-4.1,4.717,4717,sévère
+PT_070,31.44957,-8.42963,synthetic_augmented,Haouz_Mejjate,534.0,224.2,20.2,1668.2,16.55,111.19,47.1,44.3,2,Argiles rouges pliocènes,0.202,-5.85,4.853,4853,sévère
+PT_071,31.71727,-7.83447,synthetic_augmented,Haouz_Mejjate,464.0,273.7,20.1,1634.2,36.06,146.67,16.85,39.8,2,Argiles rouges pliocènes,0.356,-4.54,3.93,3930,sévère
+PT_072,31.28446,-7.55853,synthetic_augmented,Haouz_Mejjate,3079.0,295.2,19.8,853.2,4.3,191.4,55.45,180.0,1,Calcaires crétacés,0.219,-5.6,3.152,3152,sévère
+PT_073,31.69351,-7.66424,synthetic_augmented,Haouz_Mejjate,531.0,271.7,20.3,1547.9,39.05,162.32,30.71,26.6,4,Schistes paléozoïques,0.277,-6.81,3.695,3695,sévère
+PT_074,31.37401,-8.22696,synthetic_augmented,Haouz_Mejjate,741.0,264.5,20.3,1601.0,7.43,131.68,36.86,37.5,2,Argiles rouges pliocènes,0.183,-2.16,6.151,6151,sévère
+PT_075,31.3432,-8.06751,synthetic_augmented,Haouz_Mejjate,830.0,273.6,20.3,1520.6,11.99,146.15,32.95,64.2,2,Argiles rouges pliocènes,0.262,-1.47,4.409,4409,sévère
+PT_076,31.6397,-7.73441,synthetic_augmented,Haouz_Mejjate,536.0,279.5,20.7,1749.3,30.89,159.04,23.28,37.1,0,Alluvions quaternaires,0.282,-6.41,3.274,3274,sévère
+PT_077,31.58862,-8.27549,synthetic_augmented,Haouz_Mejjate,404.0,286.6,20.4,1727.0,22.05,115.44,28.36,31.9,4,Schistes paléozoïques,0.234,-6.23,4.014,4014,sévère
+PT_078,31.34104,-8.28579,synthetic_augmented,Haouz_Mejjate,776.0,260.5,20.2,1664.0,1.68,128.14,43.28,43.8,1,Calcaires crétacés,0.334,-6.61,6.014,6014,sévère
+PT_079,31.66755,-8.39414,synthetic_augmented,Haouz_Mejjate,342.0,282.4,19.9,1631.5,7.87,101.5,39.42,19.0,2,Argiles rouges pliocènes,0.263,-5.87,6.922,6922,sévère
+PT_080,31.54974,-7.69038,synthetic_augmented,Haouz_Mejjate,650.0,268.3,20.3,1591.2,24.2,167.55,28.85,33.4,1,Calcaires crétacés,0.386,-2.92,2.691,2691,modéré
+PT_081,31.74104,-8.46932,synthetic_augmented,Haouz_Mejjate,285.0,260.8,20.4,1754.0,2.97,91.71,47.92,18.5,0,Alluvions quaternaires,0.288,-4.5,7.99,7990,sévère
+PT_082,31.61032,-7.76481,synthetic_augmented,Haouz_Mejjate,536.0,280.1,19.9,1688.0,26.85,158.08,20.49,28.4,1,Calcaires crétacés,0.289,-8.66,2.898,2898,modéré
+PT_083,31.62576,-8.01931,synthetic_augmented,Haouz_Mejjate,458.0,271.9,19.9,1636.7,19.76,136.03,3.75,35.8,5,Basaltes éocènes,0.388,-12.01,3.146,3146,sévère
+PT_084,31.33929,-8.46351,synthetic_augmented,Haouz_Mejjate,669.0,254.0,19.9,1608.8,15.57,112.63,56.1,36.1,3,Conglomérats,0.18,-1.13,3.488,3488,sévère
+PT_085,31.45884,-7.53523,synthetic_augmented,Haouz_Mejjate,1166.0,284.7,20.5,1448.1,18.7,185.35,46.25,61.4,1,Calcaires crétacés,0.246,-6.71,2.483,2483,modéré
+PT_086,31.61342,-8.24241,synthetic_augmented,Haouz_Mejjate,388.0,276.4,19.9,1639.7,22.94,117.06,24.91,36.4,1,Calcaires crétacés,0.307,-9.66,2.995,2995,modéré
+PT_087,31.68006,-8.4399,synthetic_augmented,Haouz_Mejjate,324.0,274.5,20.0,1637.5,4.54,96.99,43.88,51.8,1,Calcaires crétacés,0.262,-3.71,5.056,5056,sévère
+PT_088,31.68531,-8.00045,synthetic_augmented,Haouz_Mejjate,406.0,258.9,20.1,1766.0,26.58,134.6,6.45,20.6,0,Alluvions quaternaires,0.377,-7.89,3.624,3624,sévère
+PT_089,31.73843,-8.42529,synthetic_augmented,Haouz_Mejjate,294.0,278.0,19.5,1638.1,3.11,95.68,43.83,15.4,2,Argiles rouges pliocènes,0.277,-4.03,10.002,10002,sévère
+PT_090,31.30242,-7.72443,synthetic_augmented,Haouz_Mejjate,1119.0,257.7,20.0,1419.2,11.83,176.52,43.75,56.2,2,Argiles rouges pliocènes,0.305,-4.65,4.23,4230,sévère
+PT_091,31.30533,-8.57285,synthetic_augmented,Haouz_Mejjate,622.0,237.0,20.5,1611.0,26.39,104.99,66.82,42.0,3,Conglomérats,0.233,-7.04,3.267,3267,sévère
+PT_092,31.72758,-8.06856,synthetic_augmented,Haouz_Mejjate,402.0,276.3,19.8,1632.5,30.92,126.66,13.71,59.0,0,Alluvions quaternaires,0.367,-8.81,3.049,3049,sévère
+PT_093,31.28308,-8.38042,synthetic_augmented,Haouz_Mejjate,827.0,251.7,19.9,1563.2,10.66,122.42,54.14,41.6,3,Conglomérats,0.187,-4.72,3.957,3957,sévère
+PT_094,31.35719,-8.57107,synthetic_augmented,Haouz_Mejjate,577.0,243.3,20.3,1572.7,25.75,102.53,63.73,40.6,0,Alluvions quaternaires,0.167,-7.99,3.513,3513,sévère
+PT_095,31.26934,-7.60965,synthetic_augmented,Haouz_Mejjate,2517.0,263.0,20.4,1012.7,3.53,187.86,53.32,137.2,3,Conglomérats,0.247,-4.84,3.922,3922,sévère
+PT_096,31.64895,-7.64479,synthetic_augmented,Haouz_Mejjate,563.0,283.3,20.7,1592.4,35.68,166.13,31.8,38.2,1,Calcaires crétacés,0.271,-3.98,2.644,2644,modéré
+PT_097,31.55046,-7.94337,synthetic_augmented,Haouz_Mejjate,539.0,269.3,19.8,1620.6,15.07,145.81,9.5,35.7,3,Conglomérats,0.325,-5.68,3.469,3469,sévère
+PT_098,31.51508,-8.35658,synthetic_augmented,Haouz_Mejjate,469.0,266.1,19.4,1596.1,19.12,112.75,37.9,39.7,2,Argiles rouges pliocènes,0.292,-5.76,4.408,4408,sévère
+PT_099,31.45988,-8.11263,synthetic_augmented,Haouz_Mejjate,588.0,259.5,19.4,1495.6,6.04,135.79,22.71,70.0,3,Conglomérats,0.259,-10.15,4.713,4713,sévère
+PT_100,31.28757,-8.29183,synthetic_augmented,Haouz_Mejjate,842.0,273.0,19.9,1475.4,6.99,129.87,48.21,42.8,5,Basaltes éocènes,0.211,-6.14,4.203,4203,sévère
+PT_101,31.35212,-7.62953,synthetic_augmented,Haouz_Mejjate,1935.0,275.0,19.9,1205.3,6.44,182.02,45.38,108.6,4,Schistes paléozoïques,0.199,-4.6,3.813,3813,sévère
+PT_102,31.62395,-7.86108,synthetic_augmented,Haouz_Mejjate,481.0,280.7,20.1,1698.4,26.36,149.42,11.28,32.6,0,Alluvions quaternaires,0.393,-4.83,3.219,3219,sévère
+PT_103,31.43089,-7.79442,synthetic_augmented,Haouz_Mejjate,742.0,268.8,20.4,1627.1,7.74,164.13,28.28,40.1,2,Argiles rouges pliocènes,0.253,-9.14,6.055,6055,sévère
+PT_104,31.53048,-7.99432,synthetic_augmented,Haouz_Mejjate,565.0,271.5,20.4,1684.7,10.39,142.27,11.15,44.2,2,Argiles rouges pliocènes,0.294,-6.23,5.305,5305,sévère
+PT_105,31.34381,-7.9224,synthetic_augmented,Haouz_Mejjate,974.0,281.3,20.1,1531.5,7.97,157.87,32.29,50.3,3,Conglomérats,0.293,-3.91,3.821,3821,sévère
+PT_106,31.47963,-8.00502,synthetic_augmented,Haouz_Mejjate,632.0,270.3,19.8,1561.5,5.39,143.79,16.89,36.0,0,Alluvions quaternaires,0.288,-3.93,5.231,5231,sévère
+PT_107,31.25635,-8.06449,synthetic_augmented,Haouz_Mejjate,1080.0,276.4,19.9,1454.8,21.58,151.15,42.31,61.8,4,Schistes paléozoïques,0.287,-5.21,3.051,3051,sévère
+PT_108,31.55268,-8.33911,synthetic_augmented,Haouz_Mejjate,432.0,259.8,20.0,1688.1,21.36,112.02,35.08,144.7,0,Alluvions quaternaires,0.27,-6.09,3.269,3269,sévère
+PT_109,31.65146,-7.96334,synthetic_augmented,Haouz_Mejjate,452.0,275.8,20.1,1627.9,23.86,139.55,2.86,72.1,0,Alluvions quaternaires,0.377,-6.58,3.017,3017,sévère
+PT_110,31.54793,-8.22594,synthetic_augmented,Haouz_Mejjate,439.0,263.2,19.9,1671.0,19.92,121.68,25.02,26.2,1,Calcaires crétacés,0.259,-4.22,3.159,3159,sévère
+PT_111,31.41813,-7.73017,synthetic_augmented,Haouz_Mejjate,870.0,270.6,20.4,1649.7,12.14,170.25,33.4,70.9,1,Calcaires crétacés,0.266,-8.49,3.07,3070,sévère
+PT_112,31.67285,-8.24138,synthetic_augmented,Haouz_Mejjate,369.0,260.3,20.0,1651.2,20.42,114.54,25.2,54.8,0,Alluvions quaternaires,0.321,-9.98,3.415,3415,sévère
+PT_113,31.46554,-7.70665,synthetic_augmented,Haouz_Mejjate,750.0,271.3,20.5,1663.0,16.6,170.16,31.71,55.6,0,Alluvions quaternaires,0.279,-4.15,3.233,3233,sévère
+PT_114,31.54911,-7.50019,synthetic_augmented,Haouz_Mejjate,856.0,276.4,20.3,1506.5,29.27,183.36,46.33,80.7,2,Argiles rouges pliocènes,0.285,-5.8,3.506,3506,sévère
+PT_115,31.41946,-8.55177,synthetic_augmented,Haouz_Mejjate,524.0,254.6,19.8,1660.0,25.12,101.45,59.03,36.7,4,Schistes paléozoïques,0.279,-4.07,3.716,3716,sévère
+PT_116,31.41569,-8.02228,synthetic_augmented,Haouz_Mejjate,728.0,275.2,20.1,1505.1,4.63,145.67,24.16,39.8,2,Argiles rouges pliocènes,0.258,-5.27,7.037,7037,sévère
+PT_117,31.45504,-7.9764,synthetic_augmented,Haouz_Mejjate,691.0,269.9,19.8,1508.6,7.0,147.44,19.46,47.9,0,Alluvions quaternaires,0.331,-6.46,4.517,4517,sévère
+PT_118,31.32425,-8.03275,synthetic_augmented,Haouz_Mejjate,1296.0,281.4,19.7,1427.2,14.08,150.07,34.36,68.0,0,Alluvions quaternaires,0.21,-2.37,2.941,2941,modéré
+PT_119,31.44306,-8.34527,synthetic_augmented,Haouz_Mejjate,554.0,259.6,20.1,1721.5,11.2,118.08,40.38,28.3,0,Alluvions quaternaires,0.267,-5.07,4.427,4427,sévère
+PT_120,31.54856,-8.11798,synthetic_augmented,Haouz_Mejjate,475.0,276.5,19.8,1676.2,12.71,130.8,15.9,32.2,2,Argiles rouges pliocènes,0.372,-7.11,4.989,4989,sévère
+PT_121,31.43725,-8.25571,synthetic_augmented,Haouz_Mejjate,682.0,256.0,20.0,1621.6,10.57,125.48,33.8,34.3,1,Calcaires crétacés,0.295,-5.7,3.544,3544,sévère
+PT_122,31.56039,-8.57879,synthetic_augmented,Haouz_Mejjate,422.0,251.1,19.4,1696.7,21.53,92.49,57.24,31.5,3,Conglomérats,0.185,-9.44,3.68,3680,sévère
+PT_123,31.6821,-7.69778,synthetic_augmented,Haouz_Mejjate,521.0,260.2,20.9,1746.9,36.56,160.0,27.33,55.7,0,Alluvions quaternaires,0.286,-5.33,3.091,3091,sévère
+PT_124,31.44258,-7.58383,synthetic_augmented,Haouz_Mejjate,1427.0,272.5,20.4,1400.1,15.93,181.9,42.94,75.2,5,Basaltes éocènes,0.256,-6.31,2.52,2520,modéré
+PT_125,31.62181,-8.59729,synthetic_augmented,Haouz_Mejjate,325.0,267.5,20.0,1723.2,17.71,87.15,58.45,21.0,2,Argiles rouges pliocènes,0.26,-4.57,5.312,5312,sévère
+PT_126,31.69055,-7.76069,synthetic_augmented,Haouz_Mejjate,500.0,284.2,20.2,1674.2,35.55,154.24,21.82,115.2,2,Argiles rouges pliocènes,0.321,-5.99,3.677,3677,sévère
+PT_127,31.26793,-7.64672,synthetic_augmented,Haouz_Mejjate,2032.0,256.1,20.3,1233.8,5.69,184.84,51.19,137.8,4,Schistes paléozoïques,0.225,-7.65,4.112,4112,sévère
+PT_128,31.32519,-7.89696,synthetic_augmented,Haouz_Mejjate,1106.0,284.9,20.7,1535.4,7.55,161.0,34.8,70.8,4,Schistes paléozoïques,0.277,-3.51,4.282,4282,sévère
+PT_129,31.56355,-8.41265,synthetic_augmented,Haouz_Mejjate,415.0,276.4,19.9,1625.5,17.75,105.4,41.64,32.2,1,Calcaires crétacés,0.291,-1.24,3.101,3101,sévère
+PT_130,31.6745,-8.17745,synthetic_augmented,Haouz_Mejjate,385.0,265.2,20.0,1688.5,26.28,120.11,19.33,41.8,0,Alluvions quaternaires,0.351,-1.48,3.155,3155,sévère
+PT_131,31.60727,-8.09908,synthetic_augmented,Haouz_Mejjate,446.0,256.4,20.5,1661.2,18.1,129.77,11.56,38.6,0,Alluvions quaternaires,0.315,-7.21,3.632,3632,sévère
+PT_132,31.59064,-8.12501,synthetic_augmented,Haouz_Mejjate,445.0,277.3,20.2,1616.3,17.18,128.24,14.41,25.9,2,Argiles rouges pliocènes,0.304,-8.14,4.942,4942,sévère
+PT_133,31.59544,-7.6447,synthetic_augmented,Haouz_Mejjate,626.0,272.2,19.9,1677.0,30.87,168.85,31.98,44.2,4,Schistes paléozoïques,0.244,-2.61,3.428,3428,sévère
+PT_134,31.64577,-8.31889,synthetic_augmented,Bahira,363.0,258.1,20.1,1662.3,14.9,108.98,32.13,38.8,0,Alluvions quaternaires,0.259,-6.57,3.973,3973,sévère
+PT_135,31.46115,-8.22329,synthetic_augmented,Bahira,617.0,253.0,20.1,1680.0,14.34,126.66,29.73,42.4,3,Conglomérats,0.277,-4.88,3.523,3523,sévère
+PT_136,31.68464,-8.58039,synthetic_augmented,Bahira,284.0,255.8,20.3,1764.3,12.95,84.92,57.15,16.7,2,Argiles rouges pliocènes,0.215,-7.36,6.367,6367,sévère
+PT_137,31.58152,-8.71098,synthetic_augmented,Bahira,322.0,239.0,20.1,1740.0,29.11,81.19,69.43,19.8,5,Basaltes éocènes,0.222,-1.94,3.618,3618,sévère
+PT_138,31.80481,-8.58653,synthetic_augmented,Bahira,298.0,257.0,20.2,1755.0,15.99,78.8,60.57,16.8,0,Alluvions quaternaires,0.289,-1.72,4.423,4423,sévère
+PT_139,31.47165,-8.69796,synthetic_augmented,Bahira,482.0,259.9,20.4,1621.9,36.25,86.42,70.27,26.7,2,Argiles rouges pliocènes,0.232,-3.67,4.446,4446,sévère
+PT_140,31.63861,-8.36635,synthetic_augmented,Bahira,370.0,292.0,19.6,1763.8,12.02,105.26,36.59,47.7,0,Alluvions quaternaires,0.284,-6.48,4.056,4056,sévère
+PT_141,31.56545,-8.52862,synthetic_augmented,Bahira,392.0,246.7,20.1,1735.1,18.73,96.04,52.45,21.9,5,Basaltes éocènes,0.282,-4.16,3.619,3619,sévère
+PT_142,31.45646,-8.5566,synthetic_augmented,Bahira,495.0,249.4,20.3,1701.6,27.08,99.58,57.95,34.2,2,Argiles rouges pliocènes,0.22,-7.72,4.549,4549,sévère
+PT_143,31.63104,-8.56706,synthetic_augmented,Bahira,324.0,260.5,20.1,1688.1,14.85,89.01,55.58,22.3,1,Calcaires crétacés,0.23,-8.66,3.876,3876,sévère
+PT_144,31.51012,-8.54896,synthetic_augmented,Bahira,460.0,235.3,20.3,1728.1,25.15,98.12,55.53,44.1,0,Alluvions quaternaires,0.207,-3.64,3.532,3532,sévère
+PT_145,31.77899,-8.44613,synthetic_augmented,Bahira,333.0,254.4,20.1,1670.5,6.57,92.26,47.11,16.7,0,Alluvions quaternaires,0.247,-2.94,6.194,6194,sévère
+PT_146,31.53249,-8.44672,synthetic_augmented,Bahira,444.0,239.0,20.2,1721.5,20.85,104.53,45.52,27.5,1,Calcaires crétacés,0.198,-5.43,3.372,3372,sévère
+PT_147,31.55152,-8.30552,synthetic_augmented,Bahira,438.0,257.4,19.8,1667.7,22.41,114.86,32.04,25.1,0,Alluvions quaternaires,0.294,-8.1,3.676,3676,sévère
+PT_148,31.63876,-8.65288,synthetic_augmented,Bahira,301.0,263.5,19.8,1636.0,21.22,81.73,63.71,16.0,2,Argiles rouges pliocènes,0.171,-4.91,5.412,5412,sévère
+PT_149,31.61916,-8.20111,synthetic_augmented,Bahira,404.0,263.9,19.6,1712.3,23.64,120.37,20.97,32.4,2,Argiles rouges pliocènes,0.249,-6.83,4.593,4593,sévère
+PT_150,31.76864,-8.29814,synthetic_augmented,Bahira,358.0,251.4,20.7,1708.3,15.34,105.86,33.82,50.6,1,Calcaires crétacés,0.243,-1.63,3.248,3248,sévère
+PT_151,31.57778,-8.32402,synthetic_augmented,Bahira,415.0,265.8,19.8,1654.8,19.81,111.92,33.09,59.5,1,Calcaires crétacés,0.339,-6.62,2.859,2859,modéré
+PT_152,31.83262,-8.38011,synthetic_augmented,Bahira,434.0,271.3,20.7,1671.4,14.16,95.47,44.04,24.0,4,Schistes paléozoïques,0.253,-6.6,4.738,4738,sévère
+PT_153,31.68917,-8.71956,synthetic_augmented,Bahira,260.0,247.7,20.1,1643.1,25.73,73.37,70.31,17.4,2,Argiles rouges pliocènes,0.251,-3.35,5.272,5272,sévère
+PT_154,31.65158,-8.61375,synthetic_augmented,Bahira,306.0,259.5,20.1,1688.1,17.26,84.05,60.04,32.2,0,Alluvions quaternaires,0.144,-5.23,4.122,4122,sévère
+PT_155,31.8096,-8.2429,synthetic_augmented,Bahira,416.0,259.6,19.9,1624.3,21.97,107.83,31.89,29.0,0,Alluvions quaternaires,0.271,-7.61,3.706,3706,sévère
+PT_156,31.83034,-8.43586,synthetic_augmented,Bahira,381.0,261.3,20.6,1674.9,12.34,91.25,48.53,19.9,0,Alluvions quaternaires,0.238,-6.8,4.73,4730,sévère
+PT_157,31.76541,-8.24039,synthetic_augmented,Bahira,354.0,267.5,19.9,1451.1,20.45,110.61,28.87,23.7,0,Alluvions quaternaires,0.269,-4.77,3.704,3704,sévère
+PT_158,31.70501,-8.777,synthetic_augmented,Bahira,250.0,239.4,20.1,1757.4,30.98,67.87,75.89,13.7,0,Alluvions quaternaires,0.182,-2.94,4.401,4401,sévère
+PT_159,31.53811,-8.65763,synthetic_augmented,Bahira,402.0,266.0,20.0,1690.6,28.2,87.7,65.0,55.9,0,Alluvions quaternaires,0.18,-3.28,3.342,3342,sévère
+PT_160,31.83925,-8.75602,synthetic_augmented,Bahira,222.0,225.2,20.3,1732.2,31.82,62.49,76.99,37.6,1,Calcaires crétacés,0.169,-4.29,3.425,3425,sévère
+PT_161,31.49026,-8.64569,synthetic_augmented,Bahira,468.0,248.9,20.1,1622.2,31.56,90.37,64.96,33.4,1,Calcaires crétacés,0.118,-4.0,3.099,3099,sévère
+PT_162,31.4509,-8.78035,synthetic_augmented,Bahira,483.0,234.1,21.1,1757.8,43.3,80.12,78.42,25.9,5,Basaltes éocènes,0.163,-8.12,3.479,3479,sévère
+PT_163,31.79635,-8.21495,synthetic_augmented,Bahira,376.0,267.4,20.6,1680.0,23.79,110.85,28.91,20.9,2,Argiles rouges pliocènes,0.213,-2.12,4.889,4889,sévère
+PT_164,31.74581,-8.32985,synthetic_augmented,Bahira,325.0,265.0,20.5,1681.7,11.72,103.86,35.52,19.2,2,Argiles rouges pliocènes,0.297,-9.07,6.072,6072,sévère
+PT_165,31.62096,-8.72367,synthetic_augmented,Bahira,296.0,248.0,19.4,1586.5,28.14,77.48,70.42,34.9,2,Argiles rouges pliocènes,0.161,-3.54,4.723,4723,sévère
+PT_166,31.83115,-8.33934,synthetic_augmented,Bahira,499.0,246.8,20.2,1732.8,16.19,98.8,40.68,26.9,2,Argiles rouges pliocènes,0.25,-1.8,5.163,5163,sévère
+PT_167,31.58339,-8.64961,synthetic_augmented,Bahira,337.0,262.5,20.5,1705.7,24.24,85.59,63.62,19.4,3,Conglomérats,0.26,-6.47,3.824,3824,sévère
+PT_168,31.49206,-8.59858,synthetic_augmented,Bahira,470.0,241.6,20.0,1699.7,28.99,94.54,60.58,40.8,4,Schistes paléozoïques,0.178,-6.82,3.874,3874,sévère
+PT_169,31.7649,-8.69195,synthetic_augmented,Bahira,215.0,238.2,19.9,1747.4,23.42,71.42,69.01,15.8,1,Calcaires crétacés,0.156,-8.0,3.985,3985,sévère
+PT_170,31.66286,-8.27201,synthetic_augmented,Bahira,361.0,264.4,20.2,1634.6,18.0,112.28,27.88,41.3,0,Alluvions quaternaires,0.268,-6.13,3.69,3690,sévère
+PT_171,31.50209,-8.44078,synthetic_augmented,Bahira,486.0,225.7,20.2,1672.7,21.55,106.9,45.91,34.4,0,Alluvions quaternaires,0.249,-4.98,3.705,3705,sévère
+PT_172,31.63672,-8.76585,synthetic_augmented,Bahira,275.0,253.3,19.9,1720.3,31.29,73.27,74.4,15.4,0,Alluvions quaternaires,0.216,-1.37,4.046,4046,sévère
+PT_173,31.77245,-8.34289,synthetic_augmented,Bahira,369.0,252.2,20.8,1788.3,11.69,101.74,37.81,42.1,2,Argiles rouges pliocènes,0.234,-2.55,5.63,5630,sévère
+PT_174,31.59039,-8.42307,synthetic_augmented,Bahira,389.0,285.5,20.0,1675.2,14.64,103.04,42.19,28.3,2,Argiles rouges pliocènes,0.387,-7.21,5.041,5041,sévère
+PT_175,31.68014,-9.71315,synthetic_augmented,Essaouira,0.0,189.1,19.1,1751.0,40.11,17.28,164.14,6.4,5,Basaltes éocènes,0.163,-3.54,6.022,6022,sévère
+PT_176,31.43603,-9.11039,synthetic_augmented,Essaouira,494.0,228.3,20.7,1671.8,25.6,54.34,109.28,30.1,5,Basaltes éocènes,0.18,-2.12,3.601,3601,sévère
+PT_177,31.62114,-9.31182,synthetic_augmented,Essaouira,500.0,208.1,19.6,1631.8,2.6,26.71,126.1,28.9,0,Alluvions quaternaires,0.202,-0.01,9.378,9378,sévère
+PT_178,31.58397,-9.2815,synthetic_augmented,Essaouira,490.0,212.2,19.5,1626.4,2.5,31.41,123.36,26.2,0,Alluvions quaternaires,0.191,-3.86,9.569,9569,sévère
+PT_179,31.47452,-9.61041,synthetic_augmented,Essaouira,214.0,186.3,18.9,1654.1,32.56,15.64,155.45,36.3,5,Basaltes éocènes,0.191,-3.33,4.649,4649,sévère
+PT_180,31.54149,-9.32323,synthetic_augmented,Essaouira,429.0,224.5,19.6,1702.4,6.87,31.6,127.61,27.6,1,Calcaires crétacés,0.116,-5.6,6.036,6036,sévère
+PT_181,31.37605,-9.59263,synthetic_augmented,Essaouira,274.0,192.0,19.4,1648.3,37.28,22.47,155.47,17.9,2,Argiles rouges pliocènes,0.152,-6.99,6.94,6940,sévère
+PT_182,31.46538,-9.12487,synthetic_augmented,Essaouira,476.0,232.4,19.7,1768.0,22.35,51.21,110.02,27.4,5,Basaltes éocènes,0.219,-2.73,3.68,3680,sévère
+PT_183,31.32928,-9.49016,synthetic_augmented,Essaouira,386.0,210.7,19.1,1635.8,35.09,33.3,147.06,19.9,3,Conglomérats,0.138,-4.12,4.347,4347,sévère
+PT_184,31.65276,-9.33634,synthetic_augmented,Essaouira,488.0,208.0,19.3,1535.6,6.8,22.92,128.42,29.3,0,Alluvions quaternaires,0.201,-3.01,7.067,7067,sévère
+PT_185,31.67508,-9.41455,synthetic_augmented,Essaouira,379.0,194.1,19.4,1607.3,13.69,15.28,135.88,37.3,2,Argiles rouges pliocènes,0.179,-4.37,7.872,7872,sévère
+PT_186,31.67269,-9.6182,synthetic_augmented,Essaouira,97.0,182.0,19.9,1789.8,31.19,10.75,155.14,5.1,4,Schistes paléozoïques,0.168,-7.05,8.397,8397,sévère
+PT_187,31.31399,-9.25453,synthetic_augmented,Essaouira,777.0,206.7,19.8,1563.4,32.09,53.55,125.88,54.6,4,Schistes paléozoïques,0.126,-5.3,3.85,3850,sévère
+PT_188,31.59685,-9.34822,synthetic_augmented,Essaouira,447.0,215.0,19.6,1635.4,4.58,25.59,129.61,29.4,5,Basaltes éocènes,0.121,-1.39,7.654,7654,sévère
+PT_189,31.46614,-9.56648,synthetic_augmented,Essaouira,191.0,174.3,19.8,1711.1,29.32,19.9,151.43,11.9,1,Calcaires crétacés,0.099,-8.99,5.576,5576,sévère
+PT_190,31.49005,-9.52414,synthetic_augmented,Essaouira,376.0,197.2,18.7,1660.9,24.51,23.42,147.13,20.8,5,Basaltes éocènes,0.128,-3.98,4.734,4734,sévère
+PT_191,31.52703,-9.27195,synthetic_augmented,Essaouira,519.0,218.6,19.3,1586.9,8.54,36.16,122.92,28.3,1,Calcaires crétacés,0.195,-6.07,5.093,5093,sévère
+PT_192,31.63844,-9.46163,synthetic_augmented,Essaouira,383.0,203.2,19.1,1601.3,15.89,14.96,140.27,31.6,1,Calcaires crétacés,0.146,-2.69,5.001,5001,sévère
+PT_193,31.67421,-9.37795,synthetic_augmented,Essaouira,400.0,201.6,19.4,1675.7,11.07,18.33,132.41,37.3,5,Basaltes éocènes,0.139,-5.72,5.851,5851,sévère
+PT_194,31.38845,-9.10097,synthetic_augmented,Essaouira,570.0,229.9,20.3,1573.6,30.16,58.53,109.61,45.0,5,Basaltes éocènes,0.094,-3.39,3.287,3287,sévère
+PT_195,31.51318,-9.67939,synthetic_augmented,Essaouira,145.0,189.3,18.8,1658.2,37.22,8.6,161.52,71.0,5,Basaltes éocènes,0.095,-5.16,5.097,5097,sévère
+PT_196,31.35454,-9.28892,synthetic_augmented,Essaouira,785.0,222.9,19.2,1514.1,27.31,48.81,127.83,41.3,4,Schistes paléozoïques,0.176,-4.36,3.858,3858,sévère
+PT_197,31.43385,-9.49581,synthetic_augmented,Essaouira,329.0,186.7,19.8,1645.0,26.19,27.35,145.31,17.4,5,Basaltes éocènes,0.073,-6.86,5.034,5034,sévère
+PT_198,31.59205,-9.15788,synthetic_augmented,Essaouira,371.0,224.7,19.6,1768.9,13.49,41.05,111.62,34.7,1,Calcaires crétacés,0.176,-6.11,4.259,4259,sévère
+PT_199,31.57969,-9.21944,synthetic_augmented,Essaouira,478.0,221.8,19.5,1625.5,7.96,36.57,117.51,29.8,5,Basaltes éocènes,0.178,-5.07,5.495,5495,sévère
+PT_200,31.51226,-9.30563,synthetic_augmented,Essaouira,457.0,210.9,19.4,1562.0,9.77,35.13,126.27,27.7,5,Basaltes éocènes,0.251,-1.79,4.963,4963,sévère
+PT_201,31.31978,-9.12418,synthetic_augmented,Essaouira,942.0,245.3,19.6,1483.7,35.34,62.59,113.86,70.5,4,Schistes paléozoïques,0.171,-5.56,3.33,3330,sévère
+PT_202,31.52704,-8.72587,synthetic_augmented,Chichaoua,400.0,253.3,20.2,1677.5,33.8,81.86,71.58,20.8,0,Alluvions quaternaires,0.276,-8.11,3.743,3743,sévère
+PT_203,31.4136,-8.50187,synthetic_augmented,Chichaoua,543.0,250.4,20.4,1626.1,20.43,106.1,55.01,28.9,1,Calcaires crétacés,0.271,-3.46,3.097,3097,sévère
+PT_204,31.60447,-8.48663,synthetic_augmented,Chichaoua,365.0,252.5,20.3,1739.6,13.31,97.05,48.06,56.2,2,Argiles rouges pliocènes,0.225,-2.61,5.147,5147,sévère
+PT_205,31.40597,-8.28973,synthetic_augmented,Chichaoua,699.0,271.0,19.5,1591.3,6.3,124.77,38.5,38.4,0,Alluvions quaternaires,0.231,-6.17,5.055,5055,sévère
+PT_206,31.54359,-8.38386,synthetic_augmented,Chichaoua,434.0,274.6,20.1,1673.5,20.59,108.89,39.44,80.9,1,Calcaires crétacés,0.232,-5.26,2.821,2821,modéré
+PT_207,31.45122,-8.74732,synthetic_augmented,Chichaoua,476.0,247.0,20.5,1711.1,41.07,82.96,75.39,32.1,1,Calcaires crétacés,0.166,-3.9,3.095,3095,sévère
+PT_208,31.63709,-8.44261,synthetic_augmented,Chichaoua,353.0,274.3,19.8,1792.6,9.25,98.9,43.8,19.9,5,Basaltes éocènes,0.218,-8.51,4.853,4853,sévère
+PT_209,31.50904,-8.29964,synthetic_augmented,Chichaoua,470.0,262.9,20.1,1675.1,17.68,117.71,33.13,24.2,0,Alluvions quaternaires,0.257,-6.5,3.9,3900,sévère
+PT_210,31.38604,-8.57469,synthetic_augmented,Chichaoua,545.0,249.2,20.0,1623.2,26.39,100.87,62.56,33.6,0,Alluvions quaternaires,0.264,-5.18,3.443,3443,sévère
+PT_211,31.34911,-8.73416,synthetic_augmented,Chichaoua,554.0,234.2,20.0,1640.7,41.23,89.24,78.03,55.6,0,Alluvions quaternaires,0.129,-1.88,3.257,3257,sévère
+PT_212,31.35352,-8.31406,synthetic_augmented,Chichaoua,785.0,261.2,19.5,1562.4,1.39,125.14,44.14,50.1,2,Argiles rouges pliocènes,0.237,-4.18,9.238,9238,sévère
+PT_213,31.68906,-8.32957,synthetic_augmented,Chichaoua,333.0,272.4,20.6,1775.5,11.9,106.13,33.73,24.7,0,Alluvions quaternaires,0.289,-2.45,4.462,4462,sévère
+PT_214,31.36601,-8.70582,synthetic_augmented,Chichaoua,540.0,225.7,20.2,1707.3,38.57,90.67,74.81,37.9,0,Alluvions quaternaires,0.158,-4.39,3.545,3545,sévère
+PT_215,31.45284,-8.30076,synthetic_augmented,Chichaoua,554.0,252.7,19.9,1654.5,11.44,120.95,36.22,48.9,0,Alluvions quaternaires,0.227,-2.62,4.041,4041,sévère
+PT_216,31.44109,-8.66709,synthetic_augmented,Chichaoua,497.0,227.7,20.5,1748.4,36.28,90.4,68.42,24.9,1,Calcaires crétacés,0.144,-4.12,3.338,3338,sévère
+PT_217,31.59113,-8.56396,synthetic_augmented,Chichaoua,360.0,266.3,19.5,1703.8,17.94,91.67,55.47,39.0,5,Basaltes éocènes,0.222,-6.57,3.505,3505,sévère
+PT_218,31.44255,-8.59442,synthetic_augmented,Chichaoua,501.0,249.1,20.2,1740.5,29.78,96.75,61.85,31.7,5,Basaltes éocènes,0.17,-4.34,3.287,3287,sévère
+PT_219,31.54002,-8.27453,synthetic_augmented,Chichaoua,439.0,262.9,19.9,1563.3,21.27,118.04,29.64,43.4,0,Alluvions quaternaires,0.271,-5.36,3.407,3407,sévère
+PT_220,31.69132,-8.67204,synthetic_augmented,Chichaoua,277.0,252.9,19.7,1674.1,21.25,77.04,65.85,19.3,2,Argiles rouges pliocènes,0.213,-3.95,5.394,5394,sévère
+PT_221,31.32268,-8.71181,synthetic_augmented,Chichaoua,581.0,216.1,20.4,1657.8,39.23,92.56,77.36,63.5,3,Conglomérats,0.169,0.75,3.086,3086,sévère
+PT_222,31.50338,-8.25065,synthetic_augmented,Chichaoua,470.0,265.6,19.8,1602.0,17.69,122.02,29.25,40.2,0,Alluvions quaternaires,0.229,-2.57,3.519,3519,sévère
+PT_223,31.33746,-8.41057,synthetic_augmented,Chichaoua,760.0,247.9,19.8,1554.5,10.59,117.32,52.2,41.8,4,Schistes paléozoïques,0.199,-1.65,4.386,4386,sévère
+PT_224,31.37191,-8.64242,synthetic_augmented,Chichaoua,542.0,241.3,20.1,1637.0,32.6,95.72,69.05,30.3,2,Argiles rouges pliocènes,0.161,-5.43,4.622,4622,sévère
+PT_225,31.48243,-8.52516,synthetic_augmented,Chichaoua,467.0,258.0,19.9,1738.3,25.95,101.5,54.2,56.3,0,Alluvions quaternaires,0.252,-10.15,3.372,3372,sévère
+PT_226,31.4877,-8.48278,synthetic_augmented,Chichaoua,494.0,236.1,20.0,1608.1,23.14,104.61,50.2,26.1,0,Alluvions quaternaires,0.181,-2.38,3.769,3769,sévère
+PT_227,31.38559,-8.60661,synthetic_augmented,Chichaoua,538.0,248.4,20.3,1631.3,29.38,98.13,65.32,38.1,2,Argiles rouges pliocènes,0.245,-3.48,4.358,4358,sévère
+PT_228,31.66242,-8.70052,synthetic_augmented,Chichaoua,270.0,231.2,20.1,1734.5,24.55,76.52,68.3,22.2,2,Argiles rouges pliocènes,0.225,-9.6,5.49,5490,sévère
+PT_229,31.47499,-8.39031,synthetic_augmented,Chichaoua,516.0,235.3,19.7,1570.3,16.33,112.55,42.53,31.6,0,Alluvions quaternaires,0.188,-3.31,3.911,3911,sévère
+PT_230,31.41975,-8.61355,synthetic_augmented,Chichaoua,518.0,237.4,20.6,1724.3,30.76,96.0,64.44,43.9,1,Calcaires crétacés,0.182,-4.98,2.974,2974,modéré
+PT_231,31.61965,-8.32789,synthetic_augmented,Chichaoua,385.0,270.5,20.5,1698.6,16.06,109.46,32.96,38.3,0,Alluvions quaternaires,0.24,-6.79,3.935,3935,sévère
+PT_232,31.45303,-8.46716,synthetic_augmented,Chichaoua,518.0,253.3,19.9,1649.7,19.57,107.74,50.19,29.7,0,Alluvions quaternaires,0.263,-3.04,3.574,3574,sévère
+PT_233,31.48213,-8.32419,synthetic_augmented,Chichaoua,513.0,254.6,19.3,1513.3,14.87,117.31,36.52,36.8,3,Conglomérats,0.285,-8.83,3.592,3592,sévère
+PT_234,31.3878,-8.72807,synthetic_augmented,Chichaoua,515.0,228.2,20.3,1655.8,40.86,87.67,75.86,36.7,1,Calcaires crétacés,0.096,-2.81,3.077,3077,sévère
+PT_235,31.61079,-8.38962,synthetic_augmented,Chichaoua,382.0,276.4,19.9,1646.5,13.42,104.71,38.84,20.3,1,Calcaires crétacés,0.257,-3.47,3.744,3744,sévère
+PT_236,31.59587,-8.36241,synthetic_augmented,Chichaoua,400.0,279.4,19.8,1714.9,16.1,107.76,36.41,81.0,3,Conglomérats,0.29,-5.26,3.277,3277,sévère
+PT_237,31.59942,-8.77041,synthetic_augmented,Chichaoua,320.0,246.1,20.1,1644.4,33.16,75.63,74.92,30.0,2,Argiles rouges pliocènes,0.236,-4.88,4.688,4688,sévère
+PT_238,31.3423,-8.64465,synthetic_augmented,Chichaoua,562.0,208.3,20.0,1647.0,32.74,97.03,70.68,36.0,0,Alluvions quaternaires,0.208,-5.16,3.514,3514,sévère
+PT_239,31.42083,-8.21494,synthetic_augmented,Chichaoua,660.0,268.3,20.5,1665.2,11.28,129.72,32.2,60.6,1,Calcaires crétacés,0.339,-6.66,3.263,3263,sévère
+PT_240,31.66733,-8.46955,synthetic_augmented,Chichaoua,328.0,249.2,19.8,1701.9,6.14,95.09,46.53,19.8,0,Alluvions quaternaires,0.258,-4.22,6.298,6298,sévère
+PT_241,31.69844,-8.47314,synthetic_augmented,Chichaoua,309.0,264.0,20.2,1727.0,3.25,93.27,47.29,16.6,0,Alluvions quaternaires,0.147,-3.74,8.156,8156,sévère
+PT_242,31.48901,-8.21484,synthetic_augmented,Chichaoua,494.0,286.2,20.2,1690.5,16.22,125.76,27.22,25.5,4,Schistes paléozoïques,0.255,-6.15,4.255,4255,sévère
+PT_243,31.92972,-7.66637,synthetic_augmented,Rehamna_Sraghna,737.0,264.9,21.2,1658.4,63.55,152.91,44.6,40.3,0,Alluvions quaternaires,0.117,-2.08,3.201,3201,sévère
+PT_244,31.54493,-7.85167,synthetic_augmented,Rehamna_Sraghna,553.0,276.8,20.0,1623.8,18.34,154.09,15.4,36.7,0,Alluvions quaternaires,0.293,-7.16,3.486,3486,sévère
+PT_245,31.82507,-7.8709,synthetic_augmented,Rehamna_Sraghna,567.0,262.2,20.0,1596.9,45.02,138.53,24.02,45.3,4,Schistes paléozoïques,0.351,-5.95,3.322,3322,sévère
+PT_246,31.82674,-7.56136,synthetic_augmented,Rehamna_Sraghna,572.0,271.2,21.1,1651.7,56.7,165.81,45.24,36.3,3,Conglomérats,0.21,-6.46,3.101,3101,sévère
+PT_247,31.66086,-7.41958,synthetic_augmented,Rehamna_Sraghna,717.0,275.2,21.1,1728.3,43.62,184.95,53.16,41.3,0,Alluvions quaternaires,0.225,-3.08,3.095,3095,sévère
+PT_248,31.45395,-7.65171,synthetic_augmented,Rehamna_Sraghna,871.0,278.4,20.6,1532.9,17.81,175.46,36.76,55.4,4,Schistes paléozoïques,0.262,-7.07,3.488,3488,sévère
+PT_249,31.62675,-7.59567,synthetic_augmented,Rehamna_Sraghna,603.0,269.8,21.0,1774.2,36.34,171.39,36.39,31.4,4,Schistes paléozoïques,0.366,-6.5,3.534,3534,sévère
+PT_250,31.93212,-7.76848,synthetic_augmented,Rehamna_Sraghna,778.0,267.8,20.3,1592.3,59.86,143.59,39.09,39.8,0,Alluvions quaternaires,0.239,-5.25,3.021,3021,sévère
+PT_251,31.80071,-7.59829,synthetic_augmented,Rehamna_Sraghna,558.0,248.8,21.1,1795.7,52.51,163.5,40.79,48.6,0,Alluvions quaternaires,0.265,-5.53,3.203,3203,sévère
+PT_252,31.79621,-7.86754,synthetic_augmented,Rehamna_Sraghna,610.0,267.1,20.3,1663.1,42.2,140.1,21.32,43.9,0,Alluvions quaternaires,0.306,-2.74,2.986,2986,modéré
+PT_253,31.75186,-7.42288,synthetic_augmented,Rehamna_Sraghna,656.0,261.1,21.0,1669.6,52.97,180.93,54.43,53.2,1,Calcaires crétacés,0.21,-6.22,2.648,2648,modéré
+PT_254,31.39398,-7.7718,synthetic_augmented,Rehamna_Sraghna,836.0,274.0,20.5,1626.1,7.58,167.84,32.84,51.4,4,Schistes paléozoïques,0.231,-4.34,4.829,4829,sévère
+PT_255,31.89951,-7.48979,synthetic_augmented,Rehamna_Sraghna,607.0,275.1,21.6,1790.7,67.08,169.86,55.19,31.2,5,Basaltes éocènes,0.215,-4.89,3.036,3036,sévère
+PT_256,31.43217,-7.6817,synthetic_augmented,Rehamna_Sraghna,1182.0,279.6,20.4,1552.7,16.62,173.8,35.82,72.6,3,Conglomérats,0.251,-3.42,2.74,2740,modéré
+PT_257,31.82973,-7.52961,synthetic_augmented,Rehamna_Sraghna,579.0,278.2,21.3,1691.7,58.49,168.55,48.04,33.9,1,Calcaires crétacés,0.177,-7.07,2.906,2906,modéré
+PT_258,31.97829,-7.59857,synthetic_augmented,Rehamna_Sraghna,697.0,254.6,20.8,1752.2,70.65,157.72,52.91,71.6,1,Calcaires crétacés,0.204,-8.23,2.66,2660,modéré
+PT_259,31.71496,-7.64368,synthetic_augmented,Rehamna_Sraghna,532.0,268.1,20.6,1634.1,42.07,163.11,33.2,40.5,4,Schistes paléozoïques,0.206,-11.26,3.655,3655,sévère
+PT_260,31.68344,-7.45239,synthetic_augmented,Rehamna_Sraghna,656.0,291.4,20.8,1740.4,44.87,181.12,50.29,33.9,1,Calcaires crétacés,0.233,-8.27,2.751,2751,modéré
+PT_261,31.38098,-7.74095,synthetic_augmented,Rehamna_Sraghna,1033.0,271.3,20.2,1528.6,10.35,171.11,35.78,78.2,2,Argiles rouges pliocènes,0.206,-3.47,4.553,4553,sévère
+PT_262,31.88089,-7.83187,synthetic_augmented,Rehamna_Sraghna,621.0,260.2,20.9,1668.8,52.17,139.71,31.22,41.4,3,Conglomérats,0.262,-2.67,2.965,2965,modéré
+PT_263,31.91354,-7.70852,synthetic_augmented,Rehamna_Sraghna,729.0,263.3,20.9,1601.7,60.82,149.61,40.65,43.5,2,Argiles rouges pliocènes,0.212,-3.76,3.982,3982,sévère
+PT_264,31.96977,-7.52821,synthetic_augmented,Rehamna_Sraghna,737.0,276.1,20.6,1655.1,72.3,164.39,57.01,44.3,0,Alluvions quaternaires,0.309,-5.36,2.927,2927,modéré
+PT_265,31.79751,-7.68501,synthetic_augmented,Rehamna_Sraghna,573.0,287.3,20.5,1743.3,48.98,155.96,33.55,31.4,1,Calcaires crétacés,0.242,-6.58,2.82,2820,modéré
+PT_266,31.86255,-7.41504,synthetic_augmented,Rehamna_Sraghna,586.0,269.2,21.0,1720.6,64.96,177.78,59.35,32.9,2,Argiles rouges pliocènes,0.204,-3.55,4.258,4258,sévère
+PT_267,31.66713,-7.61473,synthetic_augmented,Rehamna_Sraghna,563.0,277.2,21.0,1748.0,38.94,167.81,34.82,30.1,0,Alluvions quaternaires,0.288,-6.81,3.296,3296,sévère
+PT_268,31.87276,-7.75822,synthetic_augmented,Rehamna_Sraghna,593.0,273.6,20.7,1579.5,54.52,146.57,34.18,55.8,0,Alluvions quaternaires,0.333,-4.89,2.895,2895,modéré
+PT_269,31.80349,-7.48887,synthetic_augmented,Rehamna_Sraghna,596.0,277.2,21.6,1778.8,56.97,173.13,50.3,30.4,4,Schistes paléozoïques,0.257,-4.72,3.626,3626,sévère
+PT_270,31.932,-8.20582,synthetic_augmented,Plateau_Nord,522.0,261.7,20.4,1662.7,32.98,104.78,39.79,30.2,0,Alluvions quaternaires,0.252,-8.12,3.403,3403,sévère
+PT_271,32.08206,-8.772,synthetic_augmented,Plateau_Nord,408.0,233.3,19.8,1587.1,50.45,49.44,90.12,23.3,2,Argiles rouges pliocènes,0.211,-1.51,4.921,4921,sévère
+PT_272,32.10165,-8.00106,synthetic_augmented,Plateau_Nord,441.0,261.1,20.2,1725.7,59.97,117.72,52.48,29.3,2,Argiles rouges pliocènes,0.232,-5.47,4.43,4430,sévère
+PT_273,31.91132,-8.42249,synthetic_augmented,Plateau_Nord,423.0,250.7,20.5,1773.5,21.43,87.48,52.23,21.8,2,Argiles rouges pliocènes,0.201,-6.54,5.255,5255,sévère
+PT_274,32.08156,-8.46458,synthetic_augmented,Plateau_Nord,464.0,266.8,20.7,1702.2,40.23,76.01,67.94,48.4,2,Argiles rouges pliocènes,0.258,-4.85,4.195,4195,sévère
+PT_275,32.09792,-8.59863,synthetic_augmented,Plateau_Nord,388.0,280.3,20.4,1749.5,44.3,63.52,78.23,29.8,3,Conglomérats,0.188,-5.27,3.436,3436,sévère
+PT_276,31.96765,-8.15254,synthetic_augmented,Plateau_Nord,483.0,250.7,20.7,1644.6,39.34,107.97,40.93,60.7,4,Schistes paléozoïques,0.221,-6.79,3.549,3549,sévère
+PT_277,31.94682,-8.32834,synthetic_augmented,Plateau_Nord,520.0,263.5,20.4,1603.0,27.72,93.55,48.22,39.4,1,Calcaires crétacés,0.184,-7.33,2.99,2990,modéré
+PT_278,31.88321,-8.80726,synthetic_augmented,Plateau_Nord,298.0,233.2,20.4,1700.4,38.33,56.23,83.13,19.8,3,Conglomérats,0.11,-4.01,4.119,4119,sévère
+PT_279,32.08736,-7.83651,synthetic_augmented,Plateau_Nord,415.0,261.3,20.3,1627.7,70.87,133.24,52.63,21.6,2,Argiles rouges pliocènes,0.259,-4.03,4.546,4546,sévère
+PT_280,31.99681,-8.84325,synthetic_augmented,Plateau_Nord,431.0,229.2,20.3,1772.8,48.24,49.62,91.2,41.5,1,Calcaires crétacés,0.182,-6.3,3.27,3270,sévère
+PT_281,32.00607,-7.85803,synthetic_augmented,Plateau_Nord,436.0,266.6,20.2,1672.7,64.32,133.23,43.38,45.4,3,Conglomérats,0.233,-3.46,3.003,3003,sévère
+PT_282,32.12255,-8.18155,synthetic_augmented,Plateau_Nord,488.0,265.2,20.4,1632.6,51.43,100.59,57.98,25.2,1,Calcaires crétacés,0.253,-5.73,2.975,2975,modéré
+PT_283,32.13334,-8.30366,synthetic_augmented,Plateau_Nord,518.0,255.2,20.4,1604.9,47.99,89.09,63.77,35.4,2,Argiles rouges pliocènes,0.195,-5.51,4.386,4386,sévère
+PT_284,31.85036,-7.90947,synthetic_augmented,Plateau_Nord,642.0,272.0,19.9,1588.3,46.46,134.09,25.39,144.8,1,Calcaires crétacés,0.247,-5.04,2.429,2429,modéré
+PT_285,31.91326,-8.984,synthetic_augmented,Plateau_Nord,354.0,238.1,20.7,1705.8,45.89,39.45,100.0,28.8,0,Alluvions quaternaires,0.205,-7.08,4.15,4150,sévère
+PT_286,31.95197,-8.61851,synthetic_augmented,Plateau_Nord,361.0,255.7,20.0,1595.9,30.31,69.38,70.17,55.8,4,Schistes paléozoïques,0.213,-4.12,3.776,3776,sévère
+PT_287,31.94713,-8.46291,synthetic_augmented,Plateau_Nord,430.0,258.7,20.6,1673.3,25.29,82.21,57.68,51.3,5,Basaltes éocènes,0.136,-4.24,3.208,3208,sévère
+PT_288,32.07562,-8.25852,synthetic_augmented,Plateau_Nord,471.0,259.6,20.2,1727.4,43.48,94.76,56.1,42.3,1,Calcaires crétacés,0.287,-3.06,2.707,2707,modéré
+PT_289,31.91382,-8.59052,synthetic_augmented,Plateau_Nord,338.0,253.8,20.3,1755.8,25.31,73.97,65.78,23.3,5,Basaltes éocènes,0.312,-2.07,3.381,3381,sévère
+PT_290,31.99717,-8.1281,synthetic_augmented,Plateau_Nord,470.0,266.1,20.3,1743.2,43.29,109.07,43.16,25.8,1,Calcaires crétacés,0.238,-1.55,2.947,2947,modéré
+PT_291,31.95801,-7.82466,synthetic_augmented,Plateau_Nord,471.0,294.3,19.8,1702.7,60.38,137.69,39.32,32.2,5,Basaltes éocènes,0.246,-3.48,2.883,2883,modéré
+PT_292,31.89799,-7.94731,synthetic_augmented,Plateau_Nord,521.0,272.5,20.4,1683.6,50.75,128.83,29.96,39.6,0,Alluvions quaternaires,0.246,-8.14,3.243,3243,sévère
+PT_293,31.96338,-7.86317,synthetic_augmented,Plateau_Nord,452.0,270.9,20.0,1609.2,59.76,134.04,38.68,26.4,5,Basaltes éocènes,0.247,-8.45,3.094,3094,sévère
+PT_294,31.90163,-8.53983,synthetic_augmented,Plateau_Nord,327.0,250.3,19.4,1695.6,21.91,78.67,60.94,28.2,4,Schistes paléozoïques,0.243,-3.84,4.195,4195,sévère
+PT_295,31.88908,-8.29928,synthetic_augmented,Plateau_Nord,555.0,230.5,21.0,1694.0,23.59,98.87,41.73,28.1,5,Basaltes éocènes,0.239,-6.58,3.436,3436,sévère
+PT_296,31.91663,-7.85678,synthetic_augmented,Plateau_Nord,513.0,253.5,20.1,1665.9,55.01,136.18,33.93,31.9,4,Schistes paléozoïques,0.204,-6.21,3.763,3763,sévère
+PT_297,31.81945,-8.67773,synthetic_augmented,Bahira,240.0,254.0,19.6,1814.7,24.2,70.18,69.27,33.1,0,Alluvions quaternaires,0.167,-2.36,3.852,3852,sévère
+PT_298,31.18,-9.48399,synthetic_augmented,Zone_etendue,751.0,218.8,20.6,1652.6,49.86,45.65,151.25,55.1,3,Conglomérats,0.29,-3.18,3.147,3147,sévère
+PT_299,31.78862,-8.67152,synthetic_augmented,Bahira,230.0,242.8,20.5,1862.6,22.29,72.05,67.75,21.7,5,Basaltes éocènes,0.166,-1.42,3.888,3888,sévère
+PT_300,31.89061,-8.25724,synthetic_augmented,Plateau_Nord,595.0,251.4,20.7,1631.4,26.3,102.32,39.07,57.7,0,Alluvions quaternaires,0.285,-5.03,3.119,3119,sévère
